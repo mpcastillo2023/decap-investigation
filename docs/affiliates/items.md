@@ -6,7 +6,6 @@ sidebar_position: 3
 sidebar_custom_props:
   showInMenu: true
 ---
-
 > Contenido ilustrativo para esta demo; no representa datos ni políticas reales.
 
 ## Propósito
@@ -20,3 +19,5 @@ Añade un nombre, una breve descripción y el producto relacionado; comprueba el
 ## Consejos
 
 Mantén cada ítem fácil de identificar y usa enlaces y códigos ficticios.
+
+![](/media/screenshot-from-2026-11-25-18-20-00.png)
