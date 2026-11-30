@@ -19,5 +19,3 @@ Añade un nombre, una breve descripción y el producto relacionado; comprueba el
 ## Consejos
 
 Mantén cada ítem fácil de identificar y usa enlaces y códigos ficticios.
-
-![](/media/screenshot-from-2026-11-25-18-20-00.png)
